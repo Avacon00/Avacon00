@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 380" width="1000" height="380" role="img" aria-labelledby="t d">
   <title id="t">Marcel · Avacon00</title>
   <desc id="d">Linux, OBS und Homelab: kleine Tools, offen auf GitHub.</desc>
   <defs>
-    <radialGradient id="glow" cx="82%" cy="45%" r="55%">
-      <stop offset="0" stop-color="#EA580C" stop-opacity="0.22"/>
+    <radialGradient id="glow" cx="85%" cy="50%" r="55%">
+      <stop offset="0" stop-color="#EA580C" stop-opacity="0.24"/>
       <stop offset="1" stop-color="#EA580C" stop-opacity="0"/>
     </radialGradient>
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
       <path d="M32 0H0V32" fill="none" stroke="#111113" stroke-opacity="0.05" stroke-width="1"/>
     </pattern>
-    <clipPath id="card"><rect width="1200" height="320" rx="22"/></clipPath>
+    <clipPath id="card"><rect width="1000" height="380" rx="24"/></clipPath>
   </defs>
   <style>
     .mono{font-family:ui-monospace,'JetBrains Mono',SFMono-Regular,Menlo,Consolas,monospace}
@@ -22,37 +22,34 @@
   </style>
 
   <g clip-path="url(#card)">
-    <rect width="1200" height="320" fill="#F8F9FA"/>
-    <rect width="1200" height="320" fill="url(#grid)"/>
-    <rect width="1200" height="320" fill="url(#glow)"/>
+    <rect width="1000" height="380" fill="#F8F9FA"/>
+    <rect width="1000" height="380" fill="url(#grid)"/>
+    <rect width="1000" height="380" fill="url(#glow)"/>
   </g>
-  <rect x="0.5" y="0.5" width="1199" height="319" rx="22" fill="none" stroke="#E4E4E7"/>
+  <rect x="0.5" y="0.5" width="999" height="379" rx="24" fill="none" stroke="#E4E4E7"/>
 
-  <circle cx="64" cy="48" r="6" fill="#EA580C"/>
-  <circle cx="86" cy="48" r="6" fill="#D4D4D8"/>
-  <circle cx="108" cy="48" r="6" fill="#D4D4D8"/>
+  <circle cx="64" cy="48" r="7" fill="#EA580C"/>
+  <circle cx="88" cy="48" r="7" fill="#D4D4D8"/>
+  <circle cx="112" cy="48" r="7" fill="#D4D4D8"/>
 
-  <text x="64" y="106" class="mono" font-size="20" fill="#EA580C">$ whoami</text>
-  <text x="62" y="178" class="sans" font-size="72" font-weight="700" fill="#111113" letter-spacing="-1.5">Marcel · Avacon00</text>
-  <text x="64" y="224" class="sans" font-size="25" fill="#52525B">Linux, OBS &amp; Homelab – kleine Tools, offen auf GitHub.</text>
-  <text x="64" y="274" class="mono" font-size="18" fill="#71717A">&gt; tüftelt gerade an CactusStreamBot V3<tspan class="cur" dx="8">█</tspan></text>
+  <text x="64" y="112" class="mono" font-size="28" fill="#EA580C">$ whoami</text>
+  <text x="62" y="190" class="sans" font-size="72" font-weight="700" fill="#111113" letter-spacing="-1.5">Marcel · Avacon00</text>
+  <text x="64" y="246" class="sans" font-size="38" fill="#52525B">Linux, OBS &amp; Homelab –</text>
+  <text x="64" y="292" class="sans" font-size="38" fill="#52525B">kleine Tools, offen auf GitHub.</text>
+  <text x="64" y="346" class="mono" font-size="24" fill="#71717A">&gt; tüftelt an CactusStreamBot V3<tspan class="cur" dx="8">█</tspan></text>
 
-  <g transform="translate(985 160)">
-    <g fill="none" stroke="#EA580C" stroke-opacity="0.55" stroke-width="1.5" class="link">
-      <path d="M0 0L-120 -70"/><path d="M0 0L-95 78"/><path d="M0 0L118 -62"/><path d="M0 0L108 84"/><path d="M0 0L0 -108"/>
+  <g transform="translate(860 196)">
+    <g fill="none" stroke="#EA580C" stroke-opacity="0.6" stroke-width="2" class="link">
+      <path d="M0 0L-100 -62"/><path d="M0 0L-80 78"/><path d="M0 0L88 -60"/><path d="M0 0L80 82"/><path d="M0 0L0 -112"/>
     </g>
-    <g class="mono" font-size="13" fill="#52525B">
-      <circle cx="-120" cy="-70" r="8" fill="#FFFFFF" stroke="#EA580C"/><text x="-166" y="-88">linux</text>
-      <circle cx="-95" cy="78" r="8" fill="#FFFFFF" stroke="#EA580C"/><text x="-138" y="108">homelab</text>
-      <circle cx="118" cy="-62" r="8" fill="#FFFFFF" stroke="#EA580C"/><text x="132" y="-58">obs</text>
-      <circle cx="108" cy="84" r="8" fill="#FFFFFF" stroke="#EA580C"/><text x="122" y="94">rust</text>
-      <circle cx="0" cy="-108" r="8" fill="#FFFFFF" stroke="#EA580C"/><text x="-27" y="-126">streaming</text>
+    <g fill="#FFFFFF" stroke="#EA580C" stroke-width="2">
+      <circle cx="-100" cy="-62" r="10"/><circle cx="-80" cy="78" r="10"/><circle cx="88" cy="-60" r="10"/><circle cx="80" cy="82" r="10"/><circle cx="0" cy="-112" r="10"/>
     </g>
-    <circle r="30" fill="#EA580C" fill-opacity="0.14">
-      <animate attributeName="r" values="26;38;26" dur="3.2s" repeatCount="indefinite"/>
+    <circle r="34" fill="#EA580C" fill-opacity="0.14">
+      <animate attributeName="r" values="30;44;30" dur="3.2s" repeatCount="indefinite"/>
       <animate attributeName="fill-opacity" values="0.2;0.04;0.2" dur="3.2s" repeatCount="indefinite"/>
     </circle>
-    <circle r="15" fill="#EA580C"/>
-    <text y="5" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#FFFFFF">S</text>
+    <circle r="19" fill="#EA580C"/>
+    <text y="7" text-anchor="middle" class="mono" font-size="19" font-weight="700" fill="#FFFFFF">S</text>
   </g>
 </svg>

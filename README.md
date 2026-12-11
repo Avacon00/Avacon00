@@ -27,54 +27,36 @@ Ich tüftle aus Neugier an Dingen, die es für **Linux**, **OBS** und das eigene
 <div align="center">
 
 <a href="https://github.com/Avacon00/CactusStreamBot-V3">
-  <img src="https://raw.githubusercontent.com/Avacon00/CactusStreamBot-V3/main/docs/media/de/hero.webp" alt="CactusStreamBot V3 – Übersicht" width="720">
+  <img src="https://raw.githubusercontent.com/Avacon00/CactusStreamBot-V3/main/docs/media/de/hero.webp" alt="CactusStreamBot V3 – Übersicht" width="560">
 </a>
 
 </div>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Avacon00/CactusStreamBot-V3">🌵 CactusStreamBot V3</a></h3>
-      <p>Streaming-Zentrale auf dem eigenen PC: Twitch-Chat, Befehle, Moderation, OBS-Overlays, Text-to-Speech und Soundboard in einer App.</p>
-      <p><code>TypeScript</code> <code>Tauri</code> <code>Linux &amp; Windows</code></p>
-      <p><a href="https://cactusbot.freecactus.de">Zur Webseite ↗</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Avacon00/camera-fps-meter">📷 Camera FPS Meter</a></h3>
-      <p>OBS-Plugin, das zeigt, wie viele <em>neue</em> Frames deine Kamera wirklich liefert, statt nur wiederholter Bilder.</p>
-      <p><code>C++</code> <code>OBS Studio</code> <code>Linux first</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Avacon00/elgatokeylight-commander-linux">💡 Elgato Key Light Commander</a></h3>
-      <p>Steuert Elgato Key Lights direkt aus dem Linux-Tray, lokal per mDNS/HTTP, auch unter Wayland und COSMIC.</p>
-      <p><code>Rust</code> <code>Tauri</code> <code>MIT</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Avacon00/linux-system-dashboard">📊 Linux System Dashboard</a></h3>
-      <p>Web-Dashboard mit Live-Systemwerten, Paket-Updates, Schnellaktionen und ein paar Sicherheits-Checks.</p>
-      <p><code>JavaScript</code> <code>Self-Hosting</code> <code>MIT</code></p>
-    </td>
-  </tr>
-</table>
+- **[🌵 CactusStreamBot V3](https://github.com/Avacon00/CactusStreamBot-V3)** – Streaming-Zentrale auf dem eigenen PC: Twitch-Chat, Befehle, Moderation, OBS-Overlays, Text-to-Speech und Soundboard in einer App.<br>
+  `TypeScript` `Tauri` `Linux & Windows` · [Zur Webseite ↗](https://cactusbot.freecactus.de)
+
+- **[📷 Camera FPS Meter](https://github.com/Avacon00/camera-fps-meter)** – OBS-Plugin, das zeigt, wie viele *neue* Frames deine Kamera wirklich liefert, statt nur wiederholter Bilder.<br>
+  `C++` `OBS Studio` `Linux first`
+
+- **[💡 Elgato Key Light Commander](https://github.com/Avacon00/elgatokeylight-commander-linux)** – Steuert Elgato Key Lights direkt aus dem Linux-Tray, lokal per mDNS/HTTP, auch unter Wayland und COSMIC.<br>
+  `Rust` `Tauri` `MIT`
+
+- **[❄️ Boreal Cooling](https://github.com/Avacon00/boreal-cooling)** – NZXT-CAM-Alternative für Linux: Kraken-Pumpen, Lüfterkurven, LCD und RGB mit GTK4 und liquidctl.<br>
+  `Python` `GTK4` `GPL-3.0`
 
 <details>
 <summary><b>Weitere Projekte</b></summary>
 
 <br>
 
-| Projekt | Worum geht's | Sprache |
-| :-- | :-- | :-- |
-| [❄️ Boreal Cooling](https://github.com/Avacon00/boreal-cooling) | NZXT-CAM-Alternative für Linux: Kraken-Pumpen, Lüfterkurven, LCD und RGB | Python |
-| [🪟 ELLA](https://github.com/Avacon00/ELLA) | World-of-Warcraft-Addon: einzelne UI-Fenster skalieren, andocken und Positionen merken | Lua |
-| [📄 Ugreen Paperless-ngx](https://github.com/Avacon00/Ugreen_paperlessngx) | Docker-Setup, um Paperless-ngx sauber auf einem Ugreen NAS zu betreiben | Docker |
-| [🔄 Winget4Updater](https://github.com/Avacon00/Winget4Updater) | Windows-Programme per Winget ohne Geklicke aktuell halten | Rust |
-| [🐍 Elgato Key Lights (Python)](https://github.com/Avacon00/Elgato-Key-Lights-for-Linux) | Der erste Ansatz, Vorläufer des Rust-Tools | Python |
-| [📼 Retro-MusicBot](https://github.com/Avacon00/Retro-MusicBot) | Musikbot-Steuerung im Kassetten-Look | TypeScript |
-| [🎵 Spoteyfa](https://github.com/Avacon00/spoteyfa) | Schlichter Spotify-Player im Apfel-Stil | JavaScript |
-| [⛅ Wetter](https://github.com/Avacon00/Wetter) | Wetter-Webapp mit 5-Tage-Vorhersage in reinem HTML, CSS und JS | HTML |
+- **[📊 Linux System Dashboard](https://github.com/Avacon00/linux-system-dashboard)** – Web-Dashboard mit Live-Systemwerten, Paket-Updates und Schnellaktionen (archiviert) · `JavaScript`
+- **[🪟 ELLA](https://github.com/Avacon00/ELLA)** – World-of-Warcraft-Addon: einzelne UI-Fenster skalieren, andocken und Positionen merken · `Lua`
+- **[📄 Ugreen Paperless-ngx](https://github.com/Avacon00/Ugreen_paperlessngx)** – Docker-Setup, um Paperless-ngx sauber auf einem Ugreen NAS zu betreiben · `Docker`
+- **[🔄 Winget4Updater](https://github.com/Avacon00/Winget4Updater)** – Windows-Programme per Winget ohne Geklicke aktuell halten · `Rust`
+- **[🐍 Elgato Key Lights (Python)](https://github.com/Avacon00/Elgato-Key-Lights-for-Linux)** – der erste Ansatz, Vorläufer des Rust-Tools · `Python`
+- **[📼 Retro-MusicBot](https://github.com/Avacon00/Retro-MusicBot)** – Musikbot-Steuerung im Kassetten-Look · `TypeScript`
+- **[🎵 Spoteyfa](https://github.com/Avacon00/spoteyfa)** – schlichter Spotify-Player im Apfel-Stil · `JavaScript`
+- **[⛅ Wetter](https://github.com/Avacon00/Wetter)** – Wetter-Webapp mit 5-Tage-Vorhersage in reinem HTML, CSS und JS · `HTML`
 
 </details>
 
